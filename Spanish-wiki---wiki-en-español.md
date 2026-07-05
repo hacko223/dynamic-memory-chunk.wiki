@@ -182,4 +182,4 @@ if agente.repair_chunk(chunk_id_dañado):
 
 ## dmc_agent_format
 
-**in development**
+**en desarollo**
